@@ -1,0 +1,35 @@
+{
+  "target": "co2 \u2014 territorial fossil/industrial CO\u2082, million tonnes, excluding land-use change",
+  "research_type": "same-year regression / retrospective estimation",
+  "period": [
+    2000,
+    2020
+  ],
+  "heldout_years": [
+    2018,
+    2020
+  ],
+  "selected_model": "Hist. Gradient Boosting",
+  "selected_feature_set": "C: + wider indicators",
+  "selected_predictors": [
+    "log_gdp",
+    "log_population",
+    "log_primary_energy",
+    "agriculture_value_share",
+    "renewable_share",
+    "coal_power_share",
+    "gas_power_share",
+    "urban_share",
+    "population_growth",
+    "forest_share"
+  ],
+  "run_mode": "final",
+  "seed": 42,
+  "search_best_parameters": {
+    "regressor__model__min_samples_leaf": 10,
+    "regressor__model__max_leaf_nodes": 10,
+    "regressor__model__max_iter": 220,
+    "regressor__model__learning_rate": 0.04
+  },
+  "final_choice": "Original settings (tuning did not improve CV)"
+}

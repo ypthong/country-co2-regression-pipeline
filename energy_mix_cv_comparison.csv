@@ -1,0 +1,4 @@
+Feature set,Predictors,CV RMSLE,Fold SD
+B: GDP + population + energy quantity,3,0.33250227688807105,0.018860216684663225
+B + electricity/renewable indicators,6,0.2894462881863223,0.01913811129708455
+C: all original 10 predictors,10,0.28277086588779665,0.02745085104324677
