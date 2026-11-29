@@ -1,0 +1,5 @@
+Group,RMSLE increase,SD,Included features
+Energy,2.280345325006959,0.0371445359071463,"log_primary_energy, renewable_share, coal_power_share, gas_power_share"
+Economic,0.13854502288068618,0.013622419974602144,"log_gdp, agriculture_value_share"
+Demographic,0.12330658755233516,0.00996833779320222,"log_population, urban_share, population_growth"
+Environmental,0.04632163679887213,0.003901480098846198,forest_share
