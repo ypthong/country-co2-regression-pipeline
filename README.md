@@ -45,3 +45,13 @@ Evaluated **Ridge Regression**, **Random Forest**, and **Histogram Gradient Boos
 │   └── *.png / *.csv / run_settings.json
 ├── MA0218_CO2_Regression.ipynb
 └── DSAI Presentation.pdf
+
+## Credits
+Team CO2DE (NTU MA0218)
+Johnathan Thong: Dataset merging & cleaning, missing-value imputation, Spearman correlation analysis, and feature selection
+
+Jovin: Research framing, dataset sourcing, and exploratory data analysis (EDA)
+
+Jonathan: Model development, nested feature-set comparisons, cross-validation, and hyperparameter tuning
+
+Wee Tung: Holdout evaluation, residual diagnostics, and permutation feature importance
