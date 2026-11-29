@@ -1,0 +1,3 @@
+our 2 csv file is in "data"
+
+our cleaned csv file is in outputs "cleaned_country_year_data"
