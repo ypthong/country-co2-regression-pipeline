@@ -1,9 +1,0 @@
-rank_test_score,mean_test_score,std_test_score,params
-1,-0.28277908752851927,0.032220018021037765,"{'regressor__model__min_samples_leaf': 10, 'regressor__model__max_leaf_nodes': 10, 'regressor__model__max_iter': 220, 'regressor__model__learning_rate': 0.04}"
-2,-0.28602243688897294,0.02590954211223528,"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_leaf_nodes': 15, 'regressor__model__max_iter': 220, 'regressor__model__learning_rate': 0.04}"
-3,-0.2903825194026207,0.017590418040228654,"{'regressor__model__min_samples_leaf': 10, 'regressor__model__max_leaf_nodes': 15, 'regressor__model__max_iter': 100, 'regressor__model__learning_rate': 0.07}"
-4,-0.2914432966643716,0.018934226400930475,"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_leaf_nodes': 10, 'regressor__model__max_iter': 160, 'regressor__model__learning_rate': 0.04}"
-5,-0.2919404176461139,0.019628194151277874,"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_leaf_nodes': 15, 'regressor__model__max_iter': 100, 'regressor__model__learning_rate': 0.07}"
-6,-0.29271354956091555,0.019167223849842836,"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_leaf_nodes': 10, 'regressor__model__max_iter': 100, 'regressor__model__learning_rate': 0.07}"
-7,-0.2948559525595033,0.031004072578581156,"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_leaf_nodes': 25, 'regressor__model__max_iter': 160, 'regressor__model__learning_rate': 0.1}"
-8,-0.29954029966256995,0.02677764981483521,"{'regressor__model__min_samples_leaf': 10, 'regressor__model__max_leaf_nodes': 10, 'regressor__model__max_iter': 100, 'regressor__model__learning_rate': 0.04}"
